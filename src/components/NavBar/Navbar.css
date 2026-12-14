@@ -1,0 +1,23 @@
+.navbar {
+  background-color: #333;
+  color: white;
+  padding: 15px 25px;
+  border-bottom: 3px solid #60a5fa;
+}
+
+.navbar ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.2s;
+}
+
+.navbar a:hover {
+  color: #60a5fa;
+}
